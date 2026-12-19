@@ -1,10 +1,16 @@
 # Lisímetro electrónico de pesada con telemetría LoRa
 
-Prototipo de bajo costo que mide la **evapotranspiración (ET)** de una planta en maceta pesando continuamente el balde con una celda de carga. Los datos se envían por radio **LoRa** a una **Orange Pi Zero 2W**, se guardan en **MariaDB** y se visualizan en **Grafana**. El análisis se hace en **MATLAB**.
+| | |
+|---|---|
+| **Universidad** | Universidad Nacional de Piura |
+| **Facultad** | Facultad de Ciencias |
+| **Carrera** | Ingeniería Electrónica y Telecomunicaciones |
+| **Curso** | Instrumentación Industrial |
+| **Docente** | Mg. Ing. Yonathan Aguirre Carmen |
+| **Integrantes** | Gabriela Alessandra Vilchez Yacila<br>Vitaly Paolo Urbina Arévalo<br>Jorge André Razuri Vegas |
+| **Fecha** | Diciembre de 2026 |
 
-> Proyecto del curso **Instrumentación Industrial** — Universidad Nacional de Piura, Facultad de Ciencias.
-> Docente: Mg. Ing. Yonathan Aguirre Carmen.
-> Autores: Jorge André Razuri Vegas · Vitaly Paolo Urbina Arévalo · Gabriela Alessandra Vilchez Yacila.
+Prototipo de bajo costo que mide la **evapotranspiración (ET)** de una planta en maceta pesando continuamente el balde con una celda de carga. Los datos se envían por radio **LoRa** a una **Orange Pi Zero 2W**, se guardan en **MariaDB** y se visualizan en **Grafana**. El análisis se hace en **MATLAB**.
 
 ![Estructura del lisímetro](docs/figuras/foto_estructura.jpg)
 
