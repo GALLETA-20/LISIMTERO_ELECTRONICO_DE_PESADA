@@ -53,13 +53,6 @@ Con este balde, **1 mm de lámina de agua = 70,7 g**.
 
 ![Diagrama P&ID](hardware/pid/Diagrama_PID_lisimetro.png)
 
-```
- Celda tipo S 100 kg ──► NAU7802 (ADC 24 bit) ─┐
- Termopar tipo K ──────► MAX31855K ─────────────┤
- BME280 (T, HR, P) ─────────────────────────────┼─► PIC18F57Q84 ──► LoRa DX-LR03 ))) ((( LoRa DX-LR03 ──► Orange Pi Zero 2W
- Balancín SEN0575 (drenaje) ────────────────────┘    (trama c/10 s)        433 MHz                         │
-                                                                                                    MariaDB ──► Grafana
-```
 
 | Etiqueta ISA | Instrumento | Variable |
 |---|---|---|
