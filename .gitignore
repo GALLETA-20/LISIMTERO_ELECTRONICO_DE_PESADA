@@ -1,0 +1,36 @@
+# ---- MPLAB X / XC8: archivos generados al compilar ----
+**/build/
+**/dist/
+**/debug/
+**/_build/
+**/out/
+**/cmake/
+**/queuelogs/
+**/nbproject/private/
+**/.generated_files/
+*.o
+*.p1
+*.d
+*.pre
+*.hex
+*.elf
+*.cof
+*.map
+*.sym
+*.lst
+*.obj
+*.sdb
+*.mcs
+
+# ---- MATLAB / Octave: resultados que generan los scripts ----
+analisis/**/*.mat
+analisis/**/*.png
+analisis/**/*.csv
+*.asv
+octave-workspace
+
+# ---- Sistema y editores ----
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

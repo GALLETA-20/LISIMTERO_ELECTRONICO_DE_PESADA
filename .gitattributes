@@ -1,0 +1,13 @@
+* text=auto
+*.c   text
+*.h   text
+*.m   text
+*.md  text
+*.csv text
+*.txt text
+*.pdf  binary
+*.pptx binary
+*.png  binary
+*.jpg  binary
+*.fsch binary
+*.fbrd binary
